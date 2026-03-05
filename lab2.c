@@ -5,7 +5,7 @@ int function(int x){
 	x=x-2;
 	return x;
 }
-
+// modiifacare ca sa se vada pe giut
 int main(){
 	int a=30, i=0;
 	
