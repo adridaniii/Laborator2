@@ -6,6 +6,7 @@ int function(int x){
 	return x;
 }
 // modiifacare ca sa se vada pe giut
+// inca o modificare
 int main(){
 	int a=30, i=0;
 	
